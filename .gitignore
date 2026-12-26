@@ -1,0 +1,12 @@
+# Miniware firmware and anything built from it must not be committed
+*.hex
+*.HEX
+*.bin
+*.elf
+*.dfu
+CAL.INI*
+sim
+sim?.log
+nomount
+__pycache__/
+.DS_Store
